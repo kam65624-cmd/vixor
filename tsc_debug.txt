@@ -1,0 +1,1 @@
+src/domains/unified-asset/unified-asset.domain.ts(211,26): error TS1005: ',' expected.

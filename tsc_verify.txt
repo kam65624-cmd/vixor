@@ -1,0 +1,2 @@
+src/domains/portfolio/portfolio.domain.ts(330,29): error TS2802: Type 'Set<string>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/services/webhook.service.ts(42,45): error TS2802: Type 'MapIterator<[string, WebhookConfig[]]>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.

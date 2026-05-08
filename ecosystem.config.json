@@ -1,0 +1,23 @@
+{
+    "apps": [
+        {
+            "name": "vixor-graph-job",
+            "script": "./scripts/jobs/compute-graph-edges.ts",
+            "interpreter": "ts-node",
+            "instances": 1,
+            "exec_mode": "fork",
+            "autorestart": true,
+            "watch": false,
+            "max_memory_restart": "500M",
+            "env": {
+                "NODE_ENV": "production",
+                "REDIS_URL": "redis://localhost:6379"
+            },
+            "error_file": "./logs/graph-job-error.log",
+            "out_file": "./logs/graph-job-out.log",
+            "log_date_format": "YYYY-MM-DD HH:mm:ss Z",
+            "merge_logs": true,
+            "log_type": "json"
+        }
+    ]
+}

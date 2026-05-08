@@ -1,0 +1,78 @@
+
+> vixor-platform@0.1.0 build
+> next build
+
+  Γû▓ Next.js 14.2.1
+  - Environments: .env.local
+  - Experiments (use with caution):
+    ┬╖ instrumentationHook
+
+   Creating an optimized production build ...
+> [PWA] Compile server
+> [PWA] Compile server
+> [PWA] Compile client (static)
+> [PWA] Auto register service worker with: C:\Users\Hp\OneDrive\Desktop\New folder (2)\node_modules\next-pwa\register.js
+> [PWA] Service worker: C:\Users\Hp\OneDrive\Desktop\New folder (2)\public\sw.js
+> [PWA]   url: /sw.js
+> [PWA]   scope: /
+ ΓÜá Compiled with warnings
+
+./node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/node/instrumentation.js
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+./node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/node/instrumentation.js
+./node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/node/index.js
+./node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/platform/index.js
+./node_modules/@prisma/instrumentation/node_modules/@opentelemetry/instrumentation/build/esm/index.js
+./node_modules/@prisma/instrumentation/dist/index.js
+./node_modules/@sentry/node/build/cjs/integrations/tracing/prisma.js
+./node_modules/@sentry/node/build/cjs/index.js
+./node_modules/@sentry/nextjs/build/cjs/index.server.js
+./src/services/monitoring.service.ts
+./src/services/cache.service.ts
+./src/services/background-jobs.service.ts
+
+./node_modules/@opentelemetry/instrumentation/build/esm/platform/node/instrumentation.js
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+./node_modules/@opentelemetry/instrumentation/build/esm/platform/node/instrumentation.js
+./node_modules/@opentelemetry/instrumentation/build/esm/platform/node/index.js
+./node_modules/@opentelemetry/instrumentation/build/esm/platform/index.js
+./node_modules/@opentelemetry/instrumentation/build/esm/index.js
+./node_modules/@sentry/node/build/cjs/integrations/tracing/postgresjs.js
+./node_modules/@sentry/node/build/cjs/index.js
+./node_modules/@sentry/nextjs/build/cjs/index.server.js
+./src/services/monitoring.service.ts
+./app/api/portfolio/route.ts
+
+./node_modules/require-in-the-middle/index.js
+Critical dependency: require function is used in a way in which dependencies cannot be statically extracted
+
+Import trace for requested module:
+./node_modules/require-in-the-middle/index.js
+./node_modules/@opentelemetry/instrumentation/build/esm/platform/node/instrumentation.js
+./node_modules/@opentelemetry/instrumentation/build/esm/platform/node/index.js
+./node_modules/@opentelemetry/instrumentation/build/esm/platform/index.js
+./node_modules/@opentelemetry/instrumentation/build/esm/index.js
+./node_modules/@sentry/node/build/cjs/integrations/tracing/postgresjs.js
+./node_modules/@sentry/node/build/cjs/index.js
+./node_modules/@sentry/nextjs/build/cjs/index.server.js
+./src/services/monitoring.service.ts
+./app/api/portfolio/route.ts
+
+   Skipping linting
+   Checking validity of types ...
+Failed to compile.
+
+./src/providers/mobula.provider.ts:78:21
+Type error: Property 'signalScore' is missing in type '{ nodeId: string; relatedNodeId: string; intensity: number; isHighlightTrigger: boolean; }' but required in type '{ nodeId: string; relatedNodeId: string; intensity: number; isHighlightTrigger: boolean; signalScore: number; }'.
+
+  76 |                         txHash: swap.txHash
+  77 |                     },
+> 78 |                     hints: {
+     |                     ^
+  79 |                         nodeId: `wallet:${swap.from}`,
+  80 |                         relatedNodeId: `asset:${swap.assetSymbol}`,
+  81 |                         intensity: Math.min(1, swap.amountUsd / 1000000),
